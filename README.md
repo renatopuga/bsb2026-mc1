@@ -628,7 +628,5 @@ awk 'BEGIN {FS=OFS="\t"}
 grep -H '^#CHROM' resultados/WP019.vep.vcf resultados/WP019.normal-oculto.vcf
 ~~~
 
-A demonstração complementar do Mutect2 usa WP043/WP044 em **GRCh37**. [Comandos de apoio para o docente](TERMINAL.md)
-
 
 
